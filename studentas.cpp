@@ -18,6 +18,9 @@
 #include "nustatymai.h"
 #include "utils.h"
 
+Studentas::Studentas()
+    : vardas_(), pavarde_(), paz_(), exam_(0), galutinisVid_(0.0), galutinisMed_(0.0), valid_(false) {}
+
 Studentas::Studentas(std::istream& is, int ndKiekis) {
     skaitytiFaila(is, ndKiekis);
 }
