@@ -9,6 +9,9 @@
 #include "manual.h"
 #include "nustatymai.h"
 
+Studentas::Studentas()
+    : vardas_(), pavarde_(), paz_(), exam_(0), galutinis_(0.0), valid_(false) {}
+
 Studentas::Studentas(std::istream& is, int ndKiekis) {
     skaitytiFaila(is, ndKiekis);
 }
