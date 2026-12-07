@@ -20,7 +20,7 @@ private:
     double galutinisMed_{0.0};
     bool valid_{false};
 public:
-    Studentas() = default;
+    Studentas();
     Studentas(std::istream &, int ndKiekis);
     Studentas(bool zinomas_sk, Rezimas rezimas, std::mt19937& gen, std::uniform_int_distribution<int>& pazymiu_dist, Statistika statistika = Statistika::Vidurkis);
     double galutinis(Statistika s = Statistika::Vidurkis) const noexcept {

@@ -10,7 +10,7 @@ protected:
     std::string vardas_;
     std::string pavarde_;
 
-    Zmogus() = default;
+    Zmogus() : vardas_(), pavarde_() {}
     Zmogus(std::string vardas, std::string pavarde)
         : vardas_(std::move(vardas)), pavarde_(std::move(pavarde)) {}
     Zmogus(const Zmogus&) = default;
