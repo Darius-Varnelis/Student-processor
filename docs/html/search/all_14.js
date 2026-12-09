@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['size_0',['Struct vs Class Optimization Comparison (Speed &amp;amp; Executable Size)',['../index.html#autotoc_md21',1,'']]],
+  ['size_3a_20115_202_20kib_1',['-O1 (Executable size: 115.2 KiB)',['../index.html#autotoc_md22',1,'']]],
+  ['size_3a_20117_200_20kib_2',['-O2 (Executable size: 117.0 KiB)',['../index.html#autotoc_md23',1,'']]],
+  ['size_3a_20139_206_20kib_3',['-O3 (Executable size: 139.6 KiB)',['../index.html#autotoc_md24',1,'']]],
+  ['skaiciuotigalutini_4',['skaiciuotiGalutini',['../classStudentas.html#abdfd66835afe44fc6cba917089c1b0e7',1,'Studentas']]],
+  ['skaitytifaila_5',['skaitytiFaila',['../classStudentas.html#a961dac78eaa098f87ff6a6e7c2b7eb3b',1,'Studentas']]],
+  ['skirstytistudentus_6',['skirstytiStudentus',['../studentas_8cpp.html#ac9b5daaab51260fa50d6a82ed63c0ea8',1,'skirstytiStudentus(std::vector&lt; Studentas &gt; &amp;grupe, std::vector&lt; Studentas &gt; &amp;nuskriaustukai, Statistika s):&#160;studentas.cpp'],['../studentas_8h.html#a43936017fef529f551290060ffa5b062',1,'skirstytiStudentus(std::vector&lt; Studentas &gt; &amp;grupe, std::vector&lt; Studentas &gt; &amp;nuskriaustukai, Statistika s=Statistika::Vidurkis):&#160;studentas.cpp']]],
+  ['spausdinti_7',['spausdinti',['../classStudentas.html#a26b8b8ff29c7fcc47e7cc28ff824a1ca',1,'Studentas::spausdinti()'],['../classZmogus.html#a41a647349b1e2266c976bb91aac6776b',1,'Zmogus::spausdinti()']]],
+  ['spausdintilentele_8',['spausdintiLentele',['../results_8cpp.html#a4454748636d36b4c617d3b825620d87e',1,'spausdintiLentele(const std::string &amp;filename, const std::vector&lt; Rezultatai &gt; &amp;visi):&#160;results.cpp'],['../results_8h.html#a4454748636d36b4c617d3b825620d87e',1,'spausdintiLentele(const std::string &amp;filename, const std::vector&lt; Rezultatai &gt; &amp;visi):&#160;results.cpp']]],
+  ['speed_20executable_20size_9',['Struct vs Class Optimization Comparison (Speed &amp;amp; Executable Size)',['../index.html#autotoc_md21',1,'']]],
+  ['start_5f_10',['start_',['../classTimer.html#aa209ea0c1abe337c344eab1674e4948d',1,'Timer']]],
+  ['statistika_11',['Statistika',['../nustatymai_8h.html#a3d7c58f54aadf6dc217bee66ae323444',1,'nustatymai.h']]],
+  ['struct_20vs_20class_20comparison_12',['Struct vs Class Comparison',['../index.html#autotoc_md19',1,'']]],
+  ['struct_20vs_20class_20optimization_20comparison_20speed_20executable_20size_13',['Struct vs Class Optimization Comparison (Speed &amp;amp; Executable Size)',['../index.html#autotoc_md21',1,'']]],
+  ['struct_20vs_20class_20performance_14',['Struct vs Class performance',['../index.html#autotoc_md27',1,'']]],
+  ['structure_15',['Structure',['../index.html#autotoc_md4',1,'']]],
+  ['student_20processor_16',['Student-Processor',['../index.html',1,'']]],
+  ['studentas_17',['Studentas',['../index.html#autotoc_md34',1,'&lt;span class=&quot;tt&quot;&gt;Zmogus&lt;/span&gt; vs &lt;span class=&quot;tt&quot;&gt;Studentas&lt;/span&gt;'],['../index.html#autotoc_md31',1,'Rule of Three / Rule of Five in &lt;span class=&quot;tt&quot;&gt;class Studentas&lt;/span&gt;'],['../classStudentas.html',1,'Studentas'],['../classStudentas.html#ab459e995e8c9b24cdc9aec5b09a66539',1,'Studentas::Studentas()'],['../classStudentas.html#a53e2f89b2c12e8ee6a1ef3c4adb54c7c',1,'Studentas::Studentas(std::istream &amp;, int ndKiekis)'],['../classStudentas.html#a26003fdd56a814a1133fd4247b1622a0',1,'Studentas::Studentas(bool zinomas_sk, Rezimas rezimas, std::mt19937 &amp;gen, std::uniform_int_distribution&lt; int &gt; &amp;pazymiu_dist, Statistika statistika=Statistika::Vidurkis)'],['../classStudentas.html#aef0484fe46cf05746f8ffc0d083fcf3e',1,'Studentas::Studentas(const Studentas &amp;other)'],['../classStudentas.html#a54f11053c1fa4537345e8915c4f832b7',1,'Studentas::Studentas(Studentas &amp;&amp;) noexcept=default']]],
+  ['studentas_20cpp_18',['studentas.h / studentas.cpp',['../index.html#autotoc_md7',1,'']]],
+  ['studentas_20h_20studentas_20cpp_19',['studentas.h / studentas.cpp',['../index.html#autotoc_md7',1,'']]],
+  ['studentas_2ecpp_20',['studentas.cpp',['../studentas_8cpp.html',1,'']]],
+  ['studentas_2eh_21',['studentas.h',['../studentas_8h.html',1,'']]]
+];

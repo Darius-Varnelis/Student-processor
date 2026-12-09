@@ -1,0 +1,8 @@
+var searchData=
+[
+  ['abstract_20base_20class_20inheritance_20v1_205_0',['Abstract Base Class &amp;amp; Inheritance (v1.5)',['../index.html#autotoc_md33',1,'']]],
+  ['abu_1',['Abu',['../nustatymai_8h.html#a3d7c58f54aadf6dc217bee66ae323444ac611543ecdcc3f59210f63f19efdb72c',1,'nustatymai.h']]],
+  ['apdorotiisfailoifaila_2',['apdorotiIsFailoIFaila',['../manual_8cpp.html#aff46dcc7eec1c0d7bbed18c857f99a12',1,'apdorotiIsFailoIFaila(const std::string &amp;inputFilename, const std::string &amp;outputFilename, Statistika statistika, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika):&#160;manual.cpp'],['../manual_8h.html#aa0722370a74f3a9cbed74ef95a350798',1,'apdorotiIsFailoIFaila(const std::string &amp;inputFilename, const std::string &amp;outputFilename, Statistika statistika, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika=Statistika::Vidurkis):&#160;manual.cpp']]],
+  ['apdorotistudentus_3',['apdorotiStudentus',['../manual_8cpp.html#a502463d4c9225c52a1fd5902f24fc6f4',1,'apdorotiStudentus(const std::string &amp;filename, Statistika statistika, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika):&#160;manual.cpp'],['../manual_8h.html#af81b453e9286a6ee8660c85128e3a0f5',1,'apdorotiStudentus(const std::string &amp;filename, Statistika statistika, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika=Statistika::Vidurkis):&#160;manual.cpp']]],
+  ['arfailaiegzistuoja_4',['arFailaiEgzistuoja',['../failai_8cpp.html#afdef0b28a9447087240b7fa721e28df0',1,'arFailaiEgzistuoja(int min, int max):&#160;failai.cpp'],['../failai_8h.html#afdef0b28a9447087240b7fa721e28df0',1,'arFailaiEgzistuoja(int min, int max):&#160;failai.cpp']]]
+];

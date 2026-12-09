@@ -1,0 +1,27 @@
+<map id="zmogus.h" name="zmogus.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="134,5,218,33"/>
+<area shape="rect" id="Node000002" href="$demonstracija_8cpp.html" title=" " alt="" coords="5,232,147,260"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,48,84,233,79,231,162,46"/>
+<area shape="rect" id="Node000003" href="$studentas_8h.html" title=" " alt="" coords="270,81,367,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,38,296,80,291,82,215,43"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="255,116,212,135,167,159,121,197,88,234,84,230,117,193,164,154,210,130,260,112"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title=" " alt="" coords="330,308,411,336"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="288,116,253,148,220,183,209,202,203,221,203,240,212,258,236,283,266,299,299,310,332,318,327,318,298,315,264,304,233,287,207,262,198,241,198,220,204,200,216,180,249,144,284,119"/>
+<area shape="rect" id="Node000005" href="$manual_8cpp.html" title=" " alt="" coords="502,232,599,260"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="363,113,440,154,495,194,539,232,534,231,492,198,437,159,362,118"/>
+<area shape="rect" id="Node000006" href="$manual_8h.html" title=" " alt="" coords="318,157,400,184"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="334,120,354,157,349,156,332,125"/>
+<area shape="rect" id="Node000007" href="$studentas_8cpp.html" title=" " alt="" coords="221,232,334,260"/>
+<area shape="poly" id="edge14_Node000003_Node000007" title=" " alt="" coords="313,122,283,233,279,230,309,125"/>
+<area shape="rect" id="Node000008" href="$testai_8h.html" title=" " alt="" coords="408,232,478,260"/>
+<area shape="poly" id="edge16_Node000003_Node000008" title=" " alt="" coords="363,114,391,132,414,155,426,174,435,195,443,233,439,231,430,197,421,177,410,158,387,136,362,119"/>
+<area shape="rect" id="Node000009" href="$testai_8cpp.html" title=" " alt="" coords="515,308,600,336"/>
+<area shape="poly" id="edge15_Node000003_Node000009" title=" " alt="" coords="383,102,443,116,507,141,539,158,568,178,593,202,614,231,619,253,610,275,594,294,577,310,574,305,591,290,605,272,613,253,610,233,589,206,564,182,536,162,505,146,441,121,383,107"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="302,189,128,234,126,229,303,184"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="363,198,372,309,367,306,359,201"/>
+<area shape="poly" id="edge9_Node000006_Node000005" title=" " alt="" coords="407,188,519,232,514,232,407,193"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="335,194,293,234,290,230,331,196"/>
+<area shape="poly" id="edge11_Node000006_Node000008" title=" " alt="" coords="386,192,430,232,425,232,384,197"/>
+<area shape="poly" id="edge12_Node000008_Node000004" title=" " alt="" coords="422,270,385,310,382,305,417,272"/>
+<area shape="poly" id="edge13_Node000008_Node000009" title=" " alt="" coords="477,266,540,308,534,307,475,271"/>
+</map>

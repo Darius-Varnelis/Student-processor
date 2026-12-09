@@ -1,0 +1,9 @@
+var searchData=
+[
+  ['rankinisivedimas_0',['rankinisIvedimas',['../manual_8cpp.html#a242e91d4aadc4f20aec66fadb46e68c4',1,'rankinisIvedimas(bool zinomas_sk, Statistika statistika, Rezimas rezimas, std::ostream &amp;output, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika):&#160;manual.cpp'],['../manual_8h.html#ae3ee1dcc03971a642fc4a4d2e1d79018',1,'rankinisIvedimas(bool zinomas_sk, Statistika statistika, Rezimas rezimas, std::ostream &amp;output, Rusiuoti rusiuoti, Tvarka tvarka, Statistika rusiavimoStatistika=Statistika::Vidurkis):&#160;manual.cpp']]],
+  ['rasytiantraste_1',['rasytiAntraste',['../manual_8cpp.html#a04be3dc138edfc55818a751c06a07081',1,'rasytiAntraste(std::ostream &amp;out, Statistika statistika):&#160;manual.cpp'],['../manual_8h.html#a04be3dc138edfc55818a751c06a07081',1,'rasytiAntraste(std::ostream &amp;out, Statistika statistika):&#160;manual.cpp']]],
+  ['rasytigrupe_2',['rasytiGrupe',['../manual_8cpp.html#aeb90f27b1d0a57f11ff1d8cbd1d7a546',1,'rasytiGrupe(std::ostream &amp;out, const std::vector&lt; Studentas &gt; &amp;grupe, Statistika statistika):&#160;manual.cpp'],['../manual_8h.html#aeb90f27b1d0a57f11ff1d8cbd1d7a546',1,'rasytiGrupe(std::ostream &amp;out, const std::vector&lt; Studentas &gt; &amp;grupe, Statistika statistika):&#160;manual.cpp']]],
+  ['rasytistudenta_3',['rasytiStudenta',['../classStudentas.html#a3637df7d41a1562d078c71a48dcbbf9e',1,'Studentas']]],
+  ['reset_4',['reset',['../classTimer.html#a9020542d73357a4eef512eefaf57524b',1,'Timer']]],
+  ['rusiuotistudentus_5',['rusiuotiStudentus',['../studentas_8cpp.html#ab61b120fb06045aefd946f8db768dbcc',1,'rusiuotiStudentus(std::vector&lt; Studentas &gt; &amp;grupe, Rusiuoti r, Tvarka t, Statistika s):&#160;studentas.cpp'],['../studentas_8h.html#afcdbeab26e6942aa394ce97b5d01d8d1',1,'rusiuotiStudentus(std::vector&lt; Studentas &gt; &amp;grupe, Rusiuoti r, Tvarka t, Statistika s=Statistika::Vidurkis):&#160;studentas.cpp']]]
+];
