@@ -66,3 +66,25 @@ TEST_CASE("Stream constructor and skaiciuotiGalutini calculation of average and 
         REQUIRE_FALSE(s3.valid());
     }
 }
+
+TEST_CASE("Stream extraction operator>> parses student line and calculates grades", "[Studentas][io]") {
+    SECTION("Valid line") {
+        std::istringstream iss("Ona Onaite 6 8 10 9\n");
+        Studentas s;
+
+        REQUIRE(static_cast<bool>(iss >> s));
+        REQUIRE(s.valid());
+        REQUIRE(s.vardas() == "Ona");
+        REQUIRE(s.pavarde() == "Onaite");
+        REQUIRE(s.galutinisVid() == Approx(8.6));
+        REQUIRE(s.galutinisMed() == Approx(8.6));
+    }
+
+    SECTION("Invalid grade sets stream failbit") {
+        std::istringstream iss("Ona Onaite 6 abc 9\n");
+        Studentas s;
+
+        REQUIRE_FALSE(static_cast<bool>(iss >> s));
+        REQUIRE_FALSE(s.valid());
+    }
+}
