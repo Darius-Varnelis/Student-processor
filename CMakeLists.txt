@@ -25,6 +25,19 @@ add_executable(Student-Processor
         demonstracija.h
 )
 
+add_executable(Student-Processor-Tests
+        test.cpp
+        catch.hpp
+        failai.cpp
+        utils.cpp
+        results.cpp
+        manual.cpp
+        testai.cpp
+        studentas.cpp
+        demonstracija.cpp
+)
+
 if(WIN32)
     target_link_libraries(Student-Processor PRIVATE psapi)
+    target_link_libraries(Student-Processor-Tests PRIVATE psapi)
 endif()
