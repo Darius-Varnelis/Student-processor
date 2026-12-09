@@ -116,3 +116,42 @@ TEST_CASE("Copy and move preserve Studentas state", "[Studentas][copy-move]") {
     REQUIRE(moved.vardas() == "Tomas");
     REQUIRE(moved.galutinisVid() == Approx(10.0));
 }
+
+TEST_CASE("Sorting and splitting Studentas vectors", "[Studentas][algorithms]") {
+    std::istringstream iss(
+        "Zita Zitaite 10 10\n"
+        "Aidas Aidaitis 3 4\n"
+        "Mantas Mantaitis 5 5\n"
+    );
+
+    std::vector<Studentas> grupe;
+    Studentas s;
+    while (iss >> s) {
+        grupe.push_back(s);
+    }
+    REQUIRE(grupe.size() == 3);
+
+    SECTION("Sort by name ascending") {
+        rusiuotiStudentus(grupe, Rusiuoti::Varda, Tvarka::Didejimo);
+        REQUIRE(grupe[0].vardas() == "Aidas");
+        REQUIRE(grupe[1].vardas() == "Mantas");
+        REQUIRE(grupe[2].vardas() == "Zita");
+    }
+
+    SECTION("Sort by final grade descending") {
+        rusiuotiStudentus(grupe, Rusiuoti::Pazymi, Tvarka::Mazejimo, Statistika::Vidurkis);
+        REQUIRE(grupe[0].vardas() == "Zita");
+        REQUIRE(grupe[1].vardas() == "Mantas");
+        REQUIRE(grupe[2].vardas() == "Aidas");
+    }
+
+    SECTION("Split passing and failing students at ISLAIKYMO_RIBA") {
+        std::vector<Studentas> nuskriaustukai;
+        skirstytiStudentus(grupe, nuskriaustukai, Statistika::Vidurkis);
+
+        REQUIRE(grupe.size() == 2);
+        REQUIRE(nuskriaustukai.size() == 1);
+        REQUIRE(nuskriaustukai[0].vardas() == "Aidas");
+        REQUIRE(nuskriaustukai[0].galutinisVid() < ISLAIKYMO_RIBA);
+    }
+}
