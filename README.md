@@ -218,6 +218,18 @@ Running mode `[4]` demonstrates the Rule of Three, stream/file I/O, compile-time
 
 ![](images/Screenshot_Demonstration.png)
 
+## Unit Tests
+
+Unit tests are defined in [test.cpp](test.cpp) using Catch2 and built via the `Student-Processor-Tests` CMake target.
+
+| Test Case | What it does |
+|---|---|
+| `Default constructor initializes empty invalid student` | Verifies a default-constructed `Studentas` has empty name fields, `0.0` final grades, and `valid() == false`. |
+| `Stream constructor and skaiciuotiGalutini calculation of average and median` | Checks stream construction and `skaiciuotiGalutini()` with average/median grades, zero homework grades, and invalid inputs (out-of-range, missing, or extra tokens). |
+| `Stream extraction operator>> parses student line and calculates grades` | Tests that `operator>>` parses valid student lines and sets `failbit` (marking the student invalid) on malformed grade input. |
+| `Copy and move preserve Studentas state` | Verifies copy construction, copy assignment, self-assignment, and move construction preserve `Studentas` fields and validity. |
+| `Sorting and splitting Studentas vectors` | Tests `rusiuotiStudentus()` (by name ascending and final grade descending) and `skirstytiStudentus()` (splitting passing and failing students at `ISLAIKYMO_RIBA`). |
+
 ## Releases
 
 ### [v1.5](https://github.com/Darius-Varnelis/Student-processor/releases/tag/v1.5)
