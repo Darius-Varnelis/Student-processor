@@ -24,3 +24,45 @@ TEST_CASE("Default constructor initializes empty invalid student", "[Studentas][
 }
 
 
+TEST_CASE("Stream constructor and skaiciuotiGalutini calculation of average and median", "[Studentas][skaiciuotiGalutini]") {
+    SECTION("Valid input with different average and median") {
+        std::istringstream iss("Jonas Jonaitis 2 8 9 10 5");
+        Studentas s(iss, 4);
+
+        REQUIRE(s.valid());
+        REQUIRE(s.vardas() == "Jonas");
+        REQUIRE(s.pavarde() == "Jonaitis");
+
+        s.skaiciuotiGalutini(Statistika::Abu);
+        // Average of {2, 8, 9, 10} = 7.25 -> 0.4 * 7.25 + 0.6 * 5 = 5.9
+        // Median of {2, 8, 9, 10} = 8.5   -> 0.4 * 8.5  + 0.6 * 5 = 6.4
+        REQUIRE(s.galutinisVid() == Approx(5.9));
+        REQUIRE(s.galutinisMed() == Approx(6.4));
+        REQUIRE(s.galutinis(Statistika::Vidurkis) == Approx(5.9));
+        REQUIRE(s.galutinis(Statistika::Mediana) == Approx(6.4));
+    }
+
+    SECTION("Zero homework grades uses only exam weight") {
+        std::istringstream iss("Asta Astaite 10");
+        Studentas s(iss, 0);
+
+        REQUIRE(s.valid());
+        s.skaiciuotiGalutini(Statistika::Abu);
+        REQUIRE(s.galutinisVid() == Approx(6.0));
+        REQUIRE(s.galutinisMed() == Approx(6.0));
+    }
+
+    SECTION("Invalid inputs mark student as invalid") {
+        std::istringstream outOfRange("Petras Petraitis 8 11 9");
+        Studentas s1(outOfRange, 2);
+        REQUIRE_FALSE(s1.valid());
+
+        std::istringstream tooFew("Petras Petraitis 8 9");
+        Studentas s2(tooFew, 2);
+        REQUIRE_FALSE(s2.valid());
+
+        std::istringstream extraToken("Petras Petraitis 8 9 10 extra");
+        Studentas s3(extraToken, 2);
+        REQUIRE_FALSE(s3.valid());
+    }
+}
