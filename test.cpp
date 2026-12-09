@@ -88,3 +88,31 @@ TEST_CASE("Stream extraction operator>> parses student line and calculates grade
         REQUIRE_FALSE(s.valid());
     }
 }
+
+TEST_CASE("Copy and move preserve Studentas state", "[Studentas][copy-move]") {
+    std::istringstream iss("Tomas Tomaitis 10 10 10\n");
+    Studentas original;
+    REQUIRE(static_cast<bool>(iss >> original));
+
+    Studentas copied(original);
+    REQUIRE(copied.valid());
+    REQUIRE(copied.vardas() == "Tomas");
+    REQUIRE(copied.pavarde() == "Tomaitis");
+    REQUIRE(copied.galutinisVid() == Approx(10.0));
+    REQUIRE(copied.galutinisMed() == Approx(10.0));
+
+    Studentas assigned;
+    assigned = original;
+    REQUIRE(assigned.valid());
+    REQUIRE(assigned.vardas() == "Tomas");
+    REQUIRE(assigned.galutinisVid() == Approx(10.0));
+
+    assigned = assigned;
+    REQUIRE(assigned.valid());
+    REQUIRE(assigned.vardas() == "Tomas");
+
+    Studentas moved(std::move(copied));
+    REQUIRE(moved.valid());
+    REQUIRE(moved.vardas() == "Tomas");
+    REQUIRE(moved.galutinisVid() == Approx(10.0));
+}
